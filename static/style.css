@@ -1,0 +1,95 @@
+/* Diseño general */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Menú principal */
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+/* Botones del menú */
+.boton {
+    width: 150px;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+/* Color del ejercicio 1 */
+.ejercicio1 {
+    background-color: #b51eaa;
+}
+
+/* Color del ejercicio 2 */
+.ejercicio2 {
+    background-color: #8cbd16;
+}
+
+.boton:hover {
+    opacity: 0.85;
+}
+/* Diseño de los formularios */
+.contenedor {
+    background-color: white;
+    width: 500px;
+    max-width: 90%;
+    padding: 25px;
+    margin: 30px auto;
+    border-radius: 5px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    box-sizing: border-box;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Resultados de los ejercicios */
+.resultado {
+    text-align: left;
+    margin-top: 20px;
+    color: #333;
+}
